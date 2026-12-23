@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PODBASE — рабочее место администратора</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <div class="brand">
+        <a class="logo" href="#top">PODBASE</a>
+        <span class="section-indicator mono" id="sectionIndicator">РАБОЧЕЕ МЕСТО · 01.12.2026</span>
+      </div>
+      <nav class="main-nav">
+        <a href="#catalog">Каталог</a>
+        <a href="#booking">Бронь</a>
+        <a href="#report">Отчёт</a>
+      </nav>
+      <a class="btn btn-primary btn-compact" href="#booking">Новая бронь</a>
+    </div>
+    <div class="scroll-progress" id="scrollProgress"></div>
+  </header>
+
+  <main id="top">
+
+    <section class="hero">
+      <div class="container">
+        <p class="hero-kicker mono">ВНУТРЕННИЙ ИНТЕРФЕЙС · РЕПЕТИЦИОННАЯ БАЗА</p>
+        <h1>Рабочее место администратора</h1>
+        <p class="hero-lead">Комнаты и инвентарь PODBASE. Найдите свободную единицу и оформите бронь за минуту.</p>
+        <a class="btn btn-primary" href="#booking">Оформить бронь</a>
+
+        <div class="hero-facts">
+          <div class="fact">
+            <span class="fact-value mono">20</span>
+            <span class="fact-label mono">КОМНАТ НА 3 ПЛОЩАДКАХ</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value mono">20</span>
+            <span class="fact-label mono">ЕДИНИЦ ИНВЕНТАРЯ</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value mono" id="factBookings">27</span>
+            <span class="fact-label mono">БРОНЕЙ С ОКТЯБРЯ 2026</span>
+          </div>
+          <div class="fact">
+            <span class="fact-value mono">4</span>
+            <span class="fact-label mono">АДМИНИСТРАТОРА</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    
+    
+    <section class="section" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index mono">01</span>
+          <h2>Каталог инвентаря</h2>
+          <p class="section-note mono">СТАТУСЫ НА 01.12.2026</p>
+        </div>
+
+        <div class="catalog-tools">
+          <input class="search-input" type="search" id="searchInput"
+                 placeholder="Поиск по названию или категории" aria-label="Поиск инвентаря">
+        </div>
+
+        <div class="catalog-wrap">
+          <table class="catalog-table">
+            <thead>
+              <tr>
+                <th class="mono">№</th>
+                <th>Название</th>
+                <th>Категория</th>
+                <th>Статус</th>
+              </tr>
+            </thead>
+            <tbody id="catalogBody">
+              <tr>
+                <td class="mono cell-id">01</td>
+                <td>Shure SM58</td>
+                <td class="cell-category cell-muted">микрофон</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">02</td>
+                <td>Shure SM58 #2</td>
+                <td class="cell-category cell-muted">микрофон</td>
+                <td><span class="badge st-late">не возвращён</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">03</td>
+                <td>Sennheiser e906</td>
+                <td class="cell-category cell-muted">микрофон</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">04</td>
+                <td>AKG P5s</td>
+                <td class="cell-category cell-muted">микрофон</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">05</td>
+                <td>Marshall DSL40</td>
+                <td class="cell-category cell-muted">комбик</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">06</td>
+                <td>Fender Rumble 40</td>
+                <td class="cell-category cell-muted">комбик</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">07</td>
+                <td>Ampeg BA-110</td>
+                <td class="cell-category cell-muted">комбик</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">08</td>
+                <td>Orange Crush 12</td>
+                <td class="cell-category cell-muted">комбик</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">09</td>
+                <td>Стойка K&amp;M 210/21</td>
+                <td class="cell-category cell-muted">стойка</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">10</td>
+                <td>Стойка K&amp;M 210/21 #2</td>
+                <td class="cell-category cell-muted">стойка</td>
+                <td><span class="badge st-late">не возвращён</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">11</td>
+                <td>Стойка-журавль</td>
+                <td class="cell-category cell-muted">стойка</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">12</td>
+                <td>Стойка настольная</td>
+                <td class="cell-category cell-muted">стойка</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">13</td>
+                <td>Boss DD-8</td>
+                <td class="cell-category cell-muted">педаль</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">14</td>
+                <td>Electro-Harmonix Big Muff</td>
+                <td class="cell-category cell-muted">педаль</td>
+                <td><span class="badge st-late">не возвращён</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">15</td>
+                <td>TC Electronic Ditto</td>
+                <td class="cell-category cell-muted">педаль</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">16</td>
+                <td>Korg Pitchclip 2</td>
+                <td class="cell-category cell-muted">педаль</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">17</td>
+                <td>Кабель XLR 10 м</td>
+                <td class="cell-category cell-muted">кабель</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">18</td>
+                <td>Патчкорд 3 м</td>
+                <td class="cell-category cell-muted">кабель</td>
+                <td><span class="badge st-booked">в брони</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">19</td>
+                <td>Кабель инструментальный 6 м</td>
+                <td class="cell-category cell-muted">кабель</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+              <tr>
+                <td class="mono cell-id">20</td>
+                <td>Кабель спикерный 5 м</td>
+                <td class="cell-category cell-muted">кабель</td>
+                <td><span class="badge st-free">свободен</span></td>
+              </tr>
+            </tbody>
+          </table>
+
+          <div class="empty-state" id="catalogEmpty" hidden>
+            <p>Ничего не найдено.</p>
+            <button class="btn btn-secondary" type="button" id="resetSearch">Сбросить поиск</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="booking">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index mono">02</span>
+          <h2>Новая бронь</h2>
+          <p class="section-note mono">ОПЕРАЦИЯ ИЗ ДЗ 5</p>
+        </div>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-grid">
+            <div class="form-field">
+              <label class="mono" for="clientSelect">Клиент</label>
+              <select id="clientSelect" name="client_id">
+                <option value="">— выберите клиента —</option>
+                <option value="1">Анна Белова</option>
+                <option value="2">Марк Осипов</option>
+                <option value="3">Глеб Харин</option>
+                <option value="4">Даша Ким</option>
+                <option value="5">Иван Стрельцов</option>
+                <option value="6">Оля Морозова</option>
+                <option value="7">Никита Волков</option>
+                <option value="8">Света Ланова</option>
+                <option value="9">Артём Гусев</option>
+                <option value="10">Жанна Пак</option>
+                <option value="11">Роберт Черных</option>
+                <option value="12">Майя Седова</option>
+                <option value="13">Лёва Штейн</option>
+                <option value="14">Кира Ясень</option>
+                <option value="15">Тимур Ходжаев</option>
+                <option value="16">Вера Липова</option>
+                <option value="17">Егор Ткач</option>
+                <option value="18">Ника Дорош</option>
+                <option value="19">Ася Мятлева</option>
+                <option value="20">Ян Комов</option>
+              </select>
+              <p class="field-error mono" id="clientError" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label class="mono" for="roomSelect">Комната</label>
+              <select id="roomSelect" name="room_id">
+                <option value="">— выберите комнату —</option>
+                <option value="1">A1 · 4 места · 400 ₽/час</option>
+                <option value="2">A2 · 4 места · 450 ₽/час</option>
+                <option value="3">A3 · 6 мест · 550 ₽/час</option>
+                <option value="4">A4 · 6 мест · 600 ₽/час</option>
+                <option value="5">A5 · 8 мест · 700 ₽/час</option>
+                <option value="6">A6 · 10 мест · 850 ₽/час</option>
+                <option value="7">B1 · 4 места · 350 ₽/час</option>
+                <option value="8">B2 · 4 места · 400 ₽/час</option>
+                <option value="9">B3 · 6 мест · 500 ₽/час</option>
+                <option value="10">B4 · 6 мест · 550 ₽/час</option>
+                <option value="11">B5 · 8 мест · 650 ₽/час</option>
+                <option value="12">B6 · 12 мест · 900 ₽/час</option>
+                <option value="13">C1 · 5 мест · 450 ₽/час</option>
+                <option value="14">C2 · 5 мест · 500 ₽/час</option>
+                <option value="15">C3 · 7 мест · 600 ₽/час</option>
+                <option value="16">C4 · 7 мест · 650 ₽/час</option>
+                <option value="17">C5 · 10 мест · 800 ₽/час</option>
+                <option value="18">C6 · 10 мест · 850 ₽/час</option>
+                <option value="19">C7 · 12 мест · 1000 ₽/час</option>
+                <option value="20">C8 · 15 мест · 1200 ₽/час</option>
+              </select>
+              <p class="field-error mono" id="roomError" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label class="mono" for="startInput">Начало сеанса</label>
+              <input type="datetime-local" id="startInput" name="starts_at">
+              <p class="field-error mono" id="startError" hidden></p>
+            </div>
+
+            <div class="form-field">
+              <label class="mono" for="endInput">Окончание сеанса</label>
+              <input type="datetime-local" id="endInput" name="ends_at">
+              <p class="field-error mono" id="endError" hidden></p>
+            </div>
+          </div>
+
+          <fieldset class="items-field">
+            <legend class="mono">Инвентарь</legend>
+            <p class="field-error mono" id="itemsError" hidden></p>
+            <div class="items-grid" id="itemsGrid">
+              <label class="item-option"><input type="checkbox" value="4"><span class="mono">№ 04</span>AKG P5s</label>
+              <label class="item-option"><input type="checkbox" value="7"><span class="mono">№ 07</span>Ampeg BA-110</label>
+              <label class="item-option"><input type="checkbox" value="8"><span class="mono">№ 08</span>Orange Crush 12</label>
+              <label class="item-option"><input type="checkbox" value="11" checked><span class="mono">№ 11</span>Стойка-журавль</label>
+              <label class="item-option"><input type="checkbox" value="12"><span class="mono">№ 12</span>Стойка настольная</label>
+              <label class="item-option"><input type="checkbox" value="15" checked><span class="mono">№ 15</span>TC Electronic Ditto</label>
+              <label class="item-option"><input type="checkbox" value="16"><span class="mono">№ 16</span>Korg Pitchclip 2</label>
+              <label class="item-option"><input type="checkbox" value="19"><span class="mono">№ 19</span>Кабель инструментальный 6 м</label>
+              <label class="item-option"><input type="checkbox" value="20"><span class="mono">№ 20</span>Кабель спикерный 5 м</label>
+            </div>
+          </fieldset>
+
+          <div class="form-summary">
+            <p class="selected-line mono">Выбраны: <strong id="selectedSummary">№ 11 Стойка-журавль, № 15 TC Electronic Ditto</strong></p>
+            <button class="btn btn-primary" type="submit" id="submitBtn" disabled>Оформить бронь</button>
+          </div>
+        </form>
+
+        <div class="result-banner" id="resultBanner" hidden>
+          <p class="result-title mono" id="resultTitle"></p>
+          <p class="result-body" id="resultBody"></p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="report">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-index mono">03</span>
+          <h2>Брони за ноябрь 2026</h2>
+          <p class="section-note mono">ПЕРИОД 01.11.2026 — 30.11.2026</p>
+        </div>
+
+        <div class="report-wrap">
+          <table class="report-table">
+            <thead>
+              <tr>
+                <th>Сотрудник</th>
+                <th class="mono">БРОНЕЙ ЗА НОЯБРЬ</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>Орлова М.</td>
+                <td class="mono cell-num">8</td>
+              </tr>
+              <tr>
+                <td>Левин И.</td>
+                <td class="mono cell-num">6</td>
+              </tr>
+            </tbody>
+          </table>
+          <p class="report-note mono">ПОКАЗАНЫ АДМИНИСТРАТОРЫ С НЕ МЕНЕЕ ЧЕМ 5 БРОНЯМИ. КИМ Ю. — 3, ГУРОВ Д. — 2: НЕ ПРОШЛИ УСЛОВИЕ ОТБОРА.</p>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <h3 class="mono">НАВИГАЦИЯ</h3>
+          <a href="#catalog">Каталог</a>
+          <a href="#booking">Бронь</a>
+          <a href="#report">Отчёт</a>
+        </div>
+        <div>
+          <h3 class="mono">КОНТАКТЫ</h3>
+          <p>Репетиционная база PODBASE</p>
+          <p class="mono">+8 800 555 3535</p>
+          <p class="mono">BOOKING@PODBASE.RU</p>
+        </div>
+        <div>
+          <h3 class="mono">ПРАВОВАЯ ИНФОРМАЦИЯ</h3>
+          <p>Внутренний интерфейс сотрудников.</p>
+          <p>Все данные вымышленные (генерация ИИ), тестовый набор из seed.sql.</p>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="mono">© 2026 PODBASE</span>
+        <span class="mono">t.me/lmfaofcku ; https://t.me/zzZo0Vvv</span>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
